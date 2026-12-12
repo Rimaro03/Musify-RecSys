@@ -10,6 +10,6 @@ wheels/
 .venv
 
 # datasets and personal data: never commit (license + size + privacy)
-data/
+datasets/
 *.parquet
 models/checkpoints/
