@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# datasets and personal data: never commit (license + size + privacy)
+data/
+*.parquet
+models/checkpoints/
